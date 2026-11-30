@@ -1,6 +1,44 @@
 {
   "articles": [
     {
+      "key": "Cheng2026arXiv",
+      "year": 2026,
+      "title": "Symmetry-enabled anomalous near-field spin-to-orbital angular momentum conversion",
+      "summary": "We show that breaking continuous rotational symmetry in achiral dielectric nanostructures enables anomalous near-field spin-to-orbital angular momentum conversion, reversing the orbital angular momentum relative to the incident spin. Full-wave simulations of triangular, square, pentagonal, and clustered silicon nanopillars reveal that higher-order angular-momentum channels allowed by lower symmetry can dominate in distinct spectral bands, offering subwavelength control over optical angular momentum.",
+      "author": "Tianle Cheng, Jinsheng Lu*",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2611.35617",
+      "file": "/user_data/pdf/Cheng2026arXiv.pdf",
+      "news": "",
+      "editors_suggestion": false,
+      "featured_in_physics": false,
+      "cover": "",
+      "journal": "arXiv preprint",
+      "volume": "",
+      "number": "",
+      "pages": "arXiv:2611.35617",
+      "num": 26
+    },
+    {
+      "key": "Lu2026arXiv2",
+      "year": 2026,
+      "title": "Levitated near-field optical traps above waveguides",
+      "summary": "We demonstrate that superposing two counter-propagating guided modes of different orders lifts an evanescent intensity maximum off a waveguide surface, enabling contact-free levitated near-field optical trapping. We derive a general wavenumber criterion and show via full-wave simulations that a suspended silicon nitride waveguide can levitate a 100 nm silicon nanoparticle at a power-ratio-tunable height of 0.4 μm above the surface.",
+      "author": "Jinsheng Lu*",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2611.35586",
+      "file": "/user_data/pdf/Lu2026arXiv2.pdf",
+      "news": "",
+      "editors_suggestion": false,
+      "featured_in_physics": false,
+      "cover": "",
+      "journal": "arXiv preprint",
+      "volume": "",
+      "number": "",
+      "pages": "arXiv:2611.35586",
+      "num": 25
+    },
+    {
       "key": "Lu2026arXiv",
       "year": 2026,
       "title": "Resonance-Induced Sign Reversal of Optical Gradient Forces and Three-Dimensional Singularity Trapping",
@@ -556,6 +594,6 @@
       "num": 1
     }
   ],
-  "total_articles": 24,
+  "total_articles": 26,
   "total_conferences": 7
 }

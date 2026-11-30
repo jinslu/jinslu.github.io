@@ -500,6 +500,17 @@ a:hover { color: var(--blue-light); }
 .news-date .nd-year::before { content: " "; }
 .news-content .nc-tag { display: none; }
 .news-content p { font-size: 0.875rem; color: var(--text-mid); line-height: 1.6; }
+.news-content a { color: var(--blue); text-decoration: none; }
+.news-content a:hover { text-decoration: underline; }
+.news-photo {
+  display: block;
+  margin-top: 10px;
+  max-width: 420px;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
 
 /* ================================================================
    SIDEBAR
