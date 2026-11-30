@@ -1,10 +1,10 @@
 # 轮播幻灯片配置 / Slideshow configuration
 #
-# 增加一张：在下面复制一个 - 块，填写信息，并把图片放入 assets/img/slides/
+# 增加一张：在下面复制一个 - 块，填写信息，并把图片放入 user_data/images/slides/
 # 删除一张：删掉对应的 - 块
 # 调换顺序：上下移动 - 块
 #
-# image:    图片文件名（放在 assets/img/slides/ 目录，支持 jpg/png）
+# image:    图片文件名（放在 user_data/images/slides/ 目录，支持 jpg/png）
 #           不放图片时自动显示 SVG 占位图
 # title_cn: 中文标题
 # title_en: 英文标题

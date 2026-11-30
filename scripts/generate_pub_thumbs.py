@@ -11,12 +11,12 @@ Strategy:
   - Output: 120 px-wide JPEG, height proportional.
 """
 
-import os, json
+import argparse, os, json
 import fitz                          # PyMuPDF
 from PIL import Image
 import io
 
-BASE      = os.path.dirname(os.path.abspath(__file__))
+BASE      = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PDF_DIR   = os.path.join(BASE, "user_data", "pdf")
 OUT_DIR   = os.path.join(BASE, "user_data", "images", "pub_thumbs")
 DATA_JSON = os.path.join(BASE, "_data", "publications.json")
@@ -28,7 +28,7 @@ MIN_W     = 280      # min original image width to consider
 MIN_H     = 180      # min original image height to consider
 MIN_AR    = 0.25     # min aspect ratio (h/w)
 MAX_AR    = 4.5      # max aspect ratio (h/w)
-FORCE     = True     # set True to regenerate existing thumbs
+FORCE     = False    # pass --force to regenerate existing thumbs
 
 
 def best_image_from_pdf(pdf_path):
@@ -149,13 +149,36 @@ def make_thumb(key, pdf_rel):
         print(f"  ERR {key}: {e}")
 
 
-with open(DATA_JSON) as f:
-    data = json.load(f)
+def main():
+    global FORCE
+    parser = argparse.ArgumentParser(
+        description="Extract publication thumbnails into user_data/images/pub_thumbs/"
+    )
+    parser.add_argument(
+        "--force", action="store_true",
+        help="Regenerate thumbnails even if they already exist"
+    )
+    parser.add_argument(
+        "keys", nargs="*",
+        help="Optional publication keys to process (default: all)"
+    )
+    args = parser.parse_args()
+    FORCE = args.force
+    target_keys = set(args.keys) if args.keys else None
 
-print("=== Journal Articles ===")
-for p in data.get("articles", []):
-    make_thumb(p["key"], p.get("file", ""))
+    with open(DATA_JSON, encoding="utf-8") as f:
+        data = json.load(f)
 
-print("\n=== Conference Papers ===")
-for p in data.get("conferences", []):
-    make_thumb(p["key"], p.get("file", ""))
+    print("=== Journal Articles ===")
+    for p in data.get("articles", []):
+        if target_keys is None or p["key"] in target_keys:
+            make_thumb(p["key"], p.get("file", ""))
+
+    print("\n=== Conference Papers ===")
+    for p in data.get("conferences", []):
+        if target_keys is None or p["key"] in target_keys:
+            make_thumb(p["key"], p.get("file", ""))
+
+
+if __name__ == "__main__":
+    main()

@@ -30,8 +30,8 @@ BLUE    = '#3A8BE8'
 W_IN, H_IN = 9, 5   # inches
 DPI = 100            # → 900 × 500 px
 
-OUT_DIR = os.path.join(os.path.dirname(__file__),
-                       'user_data', 'images', 'research')
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT_DIR = os.path.join(REPO, 'user_data', 'images', 'research')
 os.makedirs(OUT_DIR, exist_ok=True)
 
 

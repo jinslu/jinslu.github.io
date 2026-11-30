@@ -33,9 +33,13 @@ permalink: /publications/
       {% if paper %}
       <div class="pub-item" {% if forloop.first %}style="padding-top:12px"{% endif %}>
         <div class="pub-num reverse">★</div>
+        {% assign thumb_path = '/user_data/images/pub_thumbs/' | append: paper.key | append: '.jpg' %}
+        {% assign thumb_file = site.static_files | where: "path", thumb_path | first %}
+        {% if thumb_file %}
         <div class="pub-thumb">
-          <img src="{{ '/user_data/images/pub_thumbs/' | append: paper.key | append: '.jpg' | relative_url }}" alt="" onerror="this.parentElement.style.display='none'">
+          <img src="{{ thumb_path | relative_url }}" alt="" onerror="this.parentElement.style.display='none'">
         </div>
+        {% endif %}
         <div class="pub-body">
           <p class="pub-title">{{ paper.title }}</p>
           <p class="pub-authors">{{ paper.author | replace: "Jinsheng Lu", "<strong>Jinsheng Lu</strong>" | replace: "Jin‐Sheng Lu", "<strong>Jin‐Sheng Lu</strong>" }}</p>
@@ -43,6 +47,8 @@ permalink: /publications/
           <p class="pub-journal">
             {% if paper.doi and paper.doi != "" %}
             <a href="https://doi.org/{{ paper.doi }}" target="_blank">{{ journal_text }}</a>
+            {% elsif paper.url and paper.url != "" %}
+            <a href="{{ paper.url }}" target="_blank">{{ journal_text }}</a>
             {% else %}
             {{ journal_text }}
             {% endif %}
@@ -115,9 +121,13 @@ permalink: /publications/
 
       <div class="pub-item" data-year="{{ paper.year }}">
         <div class="pub-num">[{{ paper.num }}]</div>
+        {% assign thumb_path = '/user_data/images/pub_thumbs/' | append: paper.key | append: '.jpg' %}
+        {% assign thumb_file = site.static_files | where: "path", thumb_path | first %}
+        {% if thumb_file %}
         <div class="pub-thumb">
-          <img src="{{ '/user_data/images/pub_thumbs/' | append: paper.key | append: '.jpg' | relative_url }}" alt="" onerror="this.parentElement.style.display='none'">
+          <img src="{{ thumb_path | relative_url }}" alt="" onerror="this.parentElement.style.display='none'">
         </div>
+        {% endif %}
         <div class="pub-body">
           <p class="pub-title">{{ paper.title }}</p>
           <p class="pub-authors">{{ paper.author | replace: "Jinsheng Lu", "<strong>Jinsheng Lu</strong>" | replace: "Jin‐Sheng Lu", "<strong>Jin‐Sheng Lu</strong>" }}</p>
@@ -125,6 +135,8 @@ permalink: /publications/
           <p class="pub-journal">
             {% if paper.doi and paper.doi != "" %}
             <a href="https://doi.org/{{ paper.doi }}" target="_blank">{{ journal_text }}</a>
+            {% elsif paper.url and paper.url != "" %}
+            <a href="{{ paper.url }}" target="_blank">{{ journal_text }}</a>
             {% else %}
             {{ journal_text }}
             {% endif %}
@@ -196,6 +208,8 @@ permalink: /publications/
         <p class="pub-journal">
           {% if paper.doi and paper.doi != "" %}
           <a href="https://doi.org/{{ paper.doi }}" target="_blank">{{ journal_text }}</a>
+          {% elsif paper.url and paper.url != "" %}
+          <a href="{{ paper.url }}" target="_blank">{{ journal_text }}</a>
           {% else %}
           {{ journal_text }}
           {% endif %}
