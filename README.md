@@ -9,7 +9,7 @@
 ```
 lab-site/
 ├── _config.yml            # GitHub 版主配置（metaphotonics.cn，默认英文）
-├── _config.boda.yml       # 博达版配置（lu.whu.edu.cn，输出到 _boda/，默认中文）
+├── _config.boda.yml       # 博达版配置（lu.whu.edu.cn，输出到 _boda/，默认英文）
 ├── _data/
 │   ├── publications.json  # 论文数据（主数据源，含摘要与报道链接）
 │   └── slides.yml         # 首页轮播图配置
@@ -41,7 +41,7 @@ git commit -m "说明"
 git push origin main
 ```
 
-### 版本 B：博达平台 → `https://lu.whu.edu.cn`（默认中文）
+### 版本 B：博达平台 → `https://lu.whu.edu.cn`（默认英文）
 
 ```bash
 bash scripts/build-boda.sh

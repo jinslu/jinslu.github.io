@@ -1248,7 +1248,7 @@ a:hover { color: var(--blue-light); }
 .rc-tags { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 .rc-tag {
   font-size: 0.75rem;
-  color: var(--text-light);
+  color: var(--text-mid);
 }
 .rc-papers { margin-top: 10px; display: flex; flex-direction: column; gap: 3px; }
 .rc-papers a {
