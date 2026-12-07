@@ -195,7 +195,7 @@
   // On load: honour URL hash
   var hash = window.location.hash.replace('#', '');
   if (hash && directionIds.indexOf(hash) !== -1) {
-    activateTab('directions');
+    activateTab('overview');
     setTimeout(function () {
       var el = document.getElementById(hash);
       if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });

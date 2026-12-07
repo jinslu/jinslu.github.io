@@ -8,38 +8,85 @@ permalink: /research/
 <div class="main-col">
 
   <!-- ══════════════════════════════════════════════════════════
-       Panel 1 · Overview
+       Panel 1 · Overview + Research Directions
   ═══════════════════════════════════════════════════════════════ -->
   <div class="rst-panel" id="rp-overview">
 
-    <div class="section-card" style="margin-bottom:28px; padding:20px 28px;">
-      <p style="color:var(--text-mid); line-height:2;">
-        <span class="cn-text">
-          集成与超构光子芯片实验室依托武汉大学集成电路学院，致力于探索光子学前沿领域。
-          研究方向涵盖微纳尺度光与物质相互作用、片上光镊、集成光芯片与光电超表面芯片四大核心方向，
-          推动光子学基础研究与光通信、精密传感、生物医学等实际应用的深度融合。
-        </span>
-        <span class="en-text">
-          The Integrated and Meta Photonics Lab at Wuhan University explores the frontiers of photonics.
-          Our four core research directions cover micro/nano-scale light–matter interactions, on-chip optical tweezers,
-          integrated photonic chips, and electrooptic metaphotonics, bridging fundamental science and
-          applications in optical communications, precision sensing, and biomedicine.
-        </span>
-      </p>
+    <div id="rp-overview-intro">
+      <div class="section-card" style="margin-bottom:22px; padding:20px 28px;">
+        <p style="color:var(--text-mid); line-height:2;">
+          <span class="cn-text">
+            集成与超构光子芯片实验室依托武汉大学集成电路学院，致力于探索光子学前沿领域。
+            研究方向涵盖微纳尺度光与物质相互作用、片上光镊、集成光芯片与光电超表面芯片四大核心方向，
+            推动光子学基础研究与光通信、精密传感、生物医学等实际应用的深度融合。
+          </span>
+          <span class="en-text">
+            The Integrated and Meta Photonics Lab at Wuhan University explores the frontiers of photonics.
+            Our four core research directions cover micro/nano-scale light–matter interactions, on-chip optical tweezers,
+            integrated photonic chips, and electrooptic metaphotonics, bridging fundamental science and
+            applications in optical communications, precision sensing, and biomedicine.
+          </span>
+        </p>
+      </div>
+
+      <!-- Research Overview Figure Montage -->
+      <figure class="ov-montage-plate">
+        <div class="ov-montage-header">
+          <span class="ov-mh-title">
+            <span class="cn-text">以超构结构与光子芯片雕刻光场：从微纳光物理到多平台功能芯片</span>
+            <span class="en-text">Sculpting Light with Meta-Structures &amp; Photonic Chips: From Micro/Nano Physics to Functional Chips</span>
+          </span>
+        </div>
+        <div class="ov-montage-grid">
+          <a href="#light-matter" class="ov-mp-cell">
+            <div class="ov-mp-img">
+              <img src="{{ '/user_data/images/research/dir1_7.jpg' | relative_url }}" alt="Light-Matter Interactions">
+            </div>
+            <div class="ov-mp-cap">
+              <strong class="cn-text">光与物质相互作用</strong>
+              <strong class="en-text">Light–Matter Interactions</strong>
+              <span class="cn-text">光学力 / 光热 / 光声操控</span>
+              <span class="en-text">Optical, photothermal &amp; acoustic forces</span>
+            </div>
+          </a>
+          <a href="#optical-tweezers" class="ov-mp-cell">
+            <div class="ov-mp-img ov-mp-dark">
+              <img src="{{ '/user_data/images/research/dir2_2.jpg' | relative_url }}" alt="On-chip Optical Tweezers">
+            </div>
+            <div class="ov-mp-cap">
+              <strong class="cn-text">片上光镊</strong>
+              <strong class="en-text">On-chip Optical Tweezers</strong>
+              <span class="cn-text">自由曲面波导三维捕获</span>
+              <span class="en-text">Waveguide-integrated 3D trapping</span>
+            </div>
+          </a>
+          <a href="#integrated-chips" class="ov-mp-cell">
+            <div class="ov-mp-img ov-mp-contain">
+              <img src="{{ '/user_data/images/research/dir3_4.png' | relative_url }}" alt="Integrated Photonic Chips">
+            </div>
+            <div class="ov-mp-cap">
+              <strong class="cn-text">集成光芯片</strong>
+              <strong class="en-text">Integrated Photonic Chips</strong>
+              <span class="cn-text">级联横模干涉与光子分子</span>
+              <span class="en-text">Cascaded modes &amp; photonic molecules</span>
+            </div>
+          </a>
+          <a href="#metaphotonics" class="ov-mp-cell">
+            <div class="ov-mp-img ov-mp-dark">
+              <img src="{{ '/user_data/images/research/dir4_1.jpg' | relative_url }}" alt="Electrooptic Metaphotonics">
+            </div>
+            <div class="ov-mp-cap">
+              <strong class="cn-text">光电超表面芯片</strong>
+              <strong class="en-text">Electrooptic Metaphotonics</strong>
+              <span class="cn-text">GHz 超高速动态波前调控</span>
+              <span class="en-text">GHz programmable wavefront steering</span>
+            </div>
+          </a>
+        </div>
+      </figure>
     </div>
 
-    <!-- Research overview diagram -->
-    <div style="text-align:center; margin-top:8px;">
-      <img src="/user_data/images/research/overview.jpg"
-           alt="Research overview diagram"
-           style="max-width:55%; height:auto; border-radius:8px;">
-    </div>
-  </div><!-- /rp-overview -->
-
-  <!-- ══════════════════════════════════════════════════════════
-       Panel 2 · Research Directions
-  ═══════════════════════════════════════════════════════════════ -->
-  <div class="rst-panel" id="rp-directions">
+    <div id="rp-directions-list">
 
     <!-- Direction 1 -->
     <div class="research-topic" id="light-matter">
@@ -187,9 +234,14 @@ permalink: /research/
           high-resolution solid-state LiDAR, and quantum information processing.
         </span>
       </p>
+      <div class="rt-gallery">
+        <figure class="rt-fig"><img src="/user_data/images/research/dir4_1.jpg" alt=""><figcaption>Electrooptic Metasurface</figcaption></figure>
+      </div>
     </div>
 
-  </div><!-- /rp-directions -->
+    </div><!-- /rp-directions-list -->
+
+  </div><!-- /rp-overview -->
 
   <!-- ══════════════════════════════════════════════════════════
        Panel 3 · Facilities
@@ -244,9 +296,6 @@ permalink: /research/
   <nav class="pyf-wrap research-subnav" aria-label="Research sections">
     <button class="rst-btn" data-panel="overview">
       <span class="cn-text">概述</span><span class="en-text">Overview</span>
-    </button>
-    <button class="rst-btn" data-panel="directions">
-      <span class="cn-text">研究兴趣</span><span class="en-text">Interests</span>
     </button>
     <button class="rst-btn" data-panel="facilities">
       <span class="cn-text">实验设备</span><span class="en-text">Facilities</span>
