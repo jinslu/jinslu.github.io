@@ -153,13 +153,13 @@ def bib_entry_to_obj(e):
             'journal': e.get('journal', ''),
             'volume':  e.get('volume', ''),
             'number':  e.get('number', ''),
-            'pages':   e.get('pages', ''),
+            'pages':   e.get('pages', '').replace('--', '–'),
         })
         return 'article', obj
     if t == 'inproceedings':
         obj.update({
             'booktitle': e.get('booktitle', ''),
-            'pages':     e.get('pages', ''),
+            'pages':     e.get('pages', '').replace('--', '–'),
             'publisher': e.get('publisher', ''),
         })
         return 'conference', obj
